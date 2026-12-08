@@ -12,6 +12,14 @@ The routes are made by `adapters/mg-dangerous-delivery/bsp_route.py` in gs-map-c
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.
 
+## Status
+
+This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
+
+- Maps are imported and converted progressively, so some are rough (geometry, textures, entities) and quality keeps improving; see the quality note above.
+- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
+- Report problems on the [issue tracker](https://github.com/zees-games/mg-dangerous-delivery-maps/issues).
+
 ## Credits
 
 | Map | Author | Source | Licence |
@@ -25,11 +33,3 @@ The authors are credited here, in [licence.json](licence.json) and in each docum
 If you made one of these maps and want it removed, open an issue at <https://github.com/zees-games/mg-dangerous-delivery-maps/issues> and it goes.
 
 Everything else is MIT, see [LICENSE](LICENSE).
-
-## Status: work in progress
-
-This repository is still a big work in progress and in active development. A lot already works, but it is not ready for general release or use yet: expect rough edges, crashes and breaking changes. No dates are promised.
-
-- Maps are imported and converted progressively, so some are rough (geometry, textures, entities) and quality keeps improving; see the quality note above.
-- It is meant for games built on GameSpice (see [gs-bootstrap](https://github.com/gamespice-platform/bootstrap)) and is one part of a very large codebase: many addons and many games, which is a big part of why things take time to finish and polish.
-- Report problems on the [issue tracker](https://github.com/zees-games/mg-dangerous-delivery-maps/issues).
