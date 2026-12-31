@@ -4,7 +4,7 @@ Mountain roads for [mg-dangerous-delivery](https://github.com/zees-games/mg-dang
 
 ## Download / Getting started
 
-This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7+](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
 
 ```bash
 git clone https://github.com/gamespice-platform/bootstrap.git
